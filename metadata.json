@@ -1,0 +1,6 @@
+{
+  "name": "REALITY",
+  "description": "Gördüğün dünyayı keşfet. Kamera aracılığıyla bitkileri, mimari yapıları, teknik sembolleri ve nesneleri tanıyan görsel bilgi uygulaması.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
